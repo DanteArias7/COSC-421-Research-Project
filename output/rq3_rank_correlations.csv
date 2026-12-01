@@ -1,0 +1,17 @@
+"network","drugs","measures","spearman"
+"full","All drugs","degree vs strength",0.98
+"full","All drugs","degree vs eigen",0.966
+"full","All drugs","degree vs pagerank",0.969
+"full","All drugs","eigen vs pagerank",0.959
+"full","OTC drugs","degree vs strength",0.951
+"full","OTC drugs","degree vs eigen",0.872
+"full","OTC drugs","degree vs pagerank",0.964
+"full","OTC drugs","eigen vs pagerank",0.925
+"major","All drugs","degree vs strength",1
+"major","All drugs","degree vs eigen",0.944
+"major","All drugs","degree vs pagerank",0.97
+"major","All drugs","eigen vs pagerank",0.864
+"major","OTC drugs","degree vs strength",1
+"major","OTC drugs","degree vs eigen",0.911
+"major","OTC drugs","degree vs pagerank",0.879
+"major","OTC drugs","eigen vs pagerank",0.696

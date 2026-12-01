@@ -1,0 +1,5 @@
+"group","n","mean","median","median_weighted_degree"
+"OTC",49,337.7,302,551
+"Prescription (Canada)",998,298.7,277.5,498
+"Prescription (not in Canada)",881,172.4,132,261
+"Prescription (all)",1879,239.5,193,372

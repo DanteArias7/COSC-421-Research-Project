@@ -1,0 +1,66 @@
+Project Description
+Your task is to identify and develop a solution for a novel problem that has not been widely addressed or solved in the existing literature or industry using network science. The project should showcase your ability to think creatively and apply your skills to tackle unique challenges. For your final project, you are required to choose a problem in your field of interest that networks can help solve. For graduate students, the project should be in your area of research.
+
+For your project, you have to identify important nodes in your network using the metrics we will cover in class, for example, what node has the highest degree and what does that mean? What is the average degree of your network? Is that good or bad? These will depend on your network. You are also required to explain how you got the data you will be working with. Your project must have at least four research questions. All analyses should be done using R. Undergraduate students can work in groups of at most 4 people and minimum of 2 people, while graduate students are required to work individually.
+
+The deliverables, deadlines and weights are below.
+
+To do
+
+Deadline
+
+Comment
+
+ Weight
+
+Form a group (undergrads) and submit the group contract. This does not apply to graduate students
+
+September 24th
+
+See group contract details.
+
+5%
+
+Choose a topic
+
+October 2nd
+
+Has to be approved by me and related to your interests.
+
+ 
+
+Proposal
+
+October 16th
+
+Max 2 pages of the problem you are trying to solve, what you plan to achieve, where you will get your data from, what the nodes and edges are, what metrics you plan to use, what analysis you plan to conduct etc. The metrics and analysis can change over time.
+
+20%
+
+Mid-project milestone report
+
+November 6th
+
+How far you have come, what challenges you have faced so far, what you have done and what is left to do.
+
+10%
+
+Presentation
+
+Dec 3rd
+
+Graduate students' presentations - 20 minutes each (Dec 3rd and 8th)
+
+Undergraduate students will submit a video recorded presentation by December 3rd
+
+30% for grads
+
+25% for undergrads
+
+ 
+
+Final report and Grad presentation
+
+Dec 8th
+
+Final report in the form of a paper to be published, maximum 14 pages, Springer format including link to GitHub repository that includes your code and data. You can include an Appendix section with other images that did not make the paper.
