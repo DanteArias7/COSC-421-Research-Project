@@ -1,0 +1,17 @@
+"measure","full_network","major_only"
+"nodes",1959,1596
+"edges",234959,39082
+"otc_drugs",49,36
+"density",0.1225,0.03071
+"average_degree",239.9,48.97
+"median_degree",193,24
+"max_degree",919,504
+"average_weighted_degree",466.4,146.9
+"global_clustering",0.461,0.3088
+"average_local_clustering",0.5091,0.4279
+"clustering_over_random",3.763,10.06
+"average_path_length",2.105,2.722
+"diameter",7,8
+"degree_assortativity",0.008155,-0.199
+"otc_vs_rx_assortativity",0.003596,0.002787
+"atc_assortativity",0.08571,0.1895

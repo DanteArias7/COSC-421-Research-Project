@@ -1,0 +1,5 @@
+"comparison","measure","median_otc","median_rx","W","p_value"
+"OTC vs Canadian prescription","degree",302,277.5,27068.5,0.205
+"OTC vs Canadian prescription","weighted_degree",551,498,24999,0.791
+"OTC vs all prescription","degree",302,193,58295,0.00144
+"OTC vs all prescription","weighted_degree",551,372,54313,0.0314

@@ -18,7 +18,7 @@
 - `weighted_degree`: same, weighted by severity (Major = 3, Moderate = 2, Minor = 1, Unknown = 1)
 
 **`network.rds`**: 1,959 drugs, 234,959 interactions, all 49 OTC drugs (the largest connected
-piece; 12 isolated drugs dropped). Vertices are drug names; vertex attributes are the
+piece; 12 drugs in small separate clusters, mostly ophthalmic glaucoma drugs, dropped). Vertices are drug names; vertex attributes are the
 `drugs.csv` columns; edge attributes are `severity` and `weight`.
 
 ## ATC groups
