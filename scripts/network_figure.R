@@ -62,3 +62,17 @@ message("wrote ", file.path(OUT, "otc_major_network.png"))
 cat("\nPrescription drugs with a Major interaction with the most OTC drugs:\n")
 print(sort(k[!is_otc], decreasing = TRUE)[1:5])
 
+
+# ---- Title-slide version ------------------------------------------------------------
+# Same network and layout, transparent background, no labels/title/legend
+# colours so it glows on the dark title slide (navy #15232e). 
+bg_plot <- function(file, bg) {
+  png(file, width = 2400, height = 1800, res = 200, bg = bg)
+  par(mar = c(0, 0, 0, 0))
+  plot(h, layout = lay, vertex.label = NA,
+       vertex.color = ifelse(V(h)$group == "OTC", "#5aa9ff", adjustcolor("#a9bccf", 0.8)),
+       edge.color = adjustcolor("#ff8a3d", alpha.f = 0.35))
+  invisible(dev.off())
+}
+bg_plot(file.path(OUT, "otc_major_network_title.png"), "transparent")
+message("wrote ", file.path(OUT, "otc_major_network_title.png"))
