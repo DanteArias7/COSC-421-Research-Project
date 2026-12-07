@@ -1,0 +1,162 @@
+"network","community","community_label","community_size","community_no_atc_share","community_otc","atc_group","atc_group_name","drugs","share","enrichment","top_group","clear_group"
+"full",1,"mixed",702,0.5028,21,"A","Alimentary tract and metabolism",57,0.1633,1.709,TRUE,FALSE
+"full",1,"mixed",702,0.5028,21,"J","Antiinfectives for systemic use",54,0.1547,1.619,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"C","Cardiovascular system",53,0.1519,1.724,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"D","Dermatologicals",27,0.0774,1.94,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"M","Musculo-skeletal system",23,0.0659,2.03,FALSE,TRUE
+"full",1,"mixed",702,0.5028,21,"B","Blood and blood forming organs",22,0.063,0.984,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"H","Systemic hormonal preparations",19,0.0544,2.094,FALSE,TRUE
+"full",1,"mixed",702,0.5028,21,"L","Antineoplastic and immunomodulating agents",19,0.0544,0.241,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"G","Genito-urinary system and sex hormones",17,0.0487,1.141,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"V","Various",17,0.0487,1.458,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"R","Respiratory system",15,0.043,0.843,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"N","Nervous system",14,0.0401,0.253,FALSE,FALSE
+"full",1,"mixed",702,0.5028,21,"S","Sensory organs",12,0.0344,0.927,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"N","Nervous system",129,0.5785,3.647,TRUE,TRUE
+"full",2,"Nervous system",416,0.4639,15,"R","Respiratory system",25,0.1121,2.197,FALSE,TRUE
+"full",2,"Nervous system",416,0.4639,15,"C","Cardiovascular system",18,0.0807,0.916,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"A","Alimentary tract and metabolism",15,0.0673,0.704,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"S","Sensory organs",9,0.0404,1.089,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"G","Genito-urinary system and sex hormones",7,0.0314,0.736,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"V","Various",7,0.0314,0.94,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"M","Musculo-skeletal system",6,0.0269,0.829,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"D","Dermatologicals",4,0.0179,0.449,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"H","Systemic hormonal preparations",1,0.0045,0.173,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"J","Antiinfectives for systemic use",1,0.0045,0.047,FALSE,FALSE
+"full",2,"Nervous system",416,0.4639,15,"L","Antineoplastic and immunomodulating agents",1,0.0045,0.02,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"L","Antineoplastic and immunomodulating agents",70,0.3097,1.374,TRUE,FALSE
+"full",3,"mixed",351,0.3561,10,"J","Antiinfectives for systemic use",33,0.146,1.528,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"A","Alimentary tract and metabolism",27,0.1195,1.251,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"N","Nervous system",18,0.0796,0.502,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"G","Genito-urinary system and sex hormones",16,0.0708,1.659,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"C","Cardiovascular system",15,0.0664,0.753,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"R","Respiratory system",13,0.0575,1.127,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"B","Blood and blood forming organs",8,0.0354,0.553,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"P","Antiparasitic products",7,0.031,3.038,FALSE,TRUE
+"full",3,"mixed",351,0.3561,10,"H","Systemic hormonal preparations",6,0.0265,1.02,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"S","Sensory organs",6,0.0265,0.714,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"D","Dermatologicals",3,0.0133,0.333,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"V","Various",3,0.0133,0.398,FALSE,FALSE
+"full",3,"mixed",351,0.3561,10,"M","Musculo-skeletal system",1,0.0044,0.136,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"L","Antineoplastic and immunomodulating agents",145,0.7214,3.2,TRUE,TRUE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"J","Antiinfectives for systemic use",14,0.0697,0.729,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"C","Cardiovascular system",8,0.0398,0.452,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"B","Blood and blood forming organs",6,0.0299,0.467,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"V","Various",5,0.0249,0.746,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"M","Musculo-skeletal system",4,0.0199,0.613,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"N","Nervous system",4,0.0199,0.125,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"S","Sensory organs",4,0.0199,0.536,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"A","Alimentary tract and metabolism",2,0.01,0.105,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"D","Dermatologicals",2,0.01,0.251,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"G","Genito-urinary system and sex hormones",2,0.01,0.234,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"P","Antiparasitic products",2,0.01,0.98,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"R","Respiratory system",2,0.01,0.196,FALSE,FALSE
+"full",4,"Antineoplastic and immunomodulating agents",333,0.3964,1,"H","Systemic hormonal preparations",1,0.005,0.192,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"B","Blood and blood forming organs",33,0.541,8.452,TRUE,TRUE
+"full",5,"Blood and blood forming organs",122,0.5,2,"L","Antineoplastic and immunomodulating agents",8,0.1311,0.582,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"S","Sensory organs",7,0.1148,3.094,FALSE,TRUE
+"full",5,"Blood and blood forming organs",122,0.5,2,"V","Various",3,0.0492,1.473,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"D","Dermatologicals",2,0.0328,0.822,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"G","Genito-urinary system and sex hormones",2,0.0328,0.769,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"P","Antiparasitic products",2,0.0328,3.214,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"A","Alimentary tract and metabolism",1,0.0164,0.172,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"C","Cardiovascular system",1,0.0164,0.186,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"M","Musculo-skeletal system",1,0.0164,0.505,FALSE,FALSE
+"full",5,"Blood and blood forming organs",122,0.5,2,"N","Nervous system",1,0.0164,0.103,FALSE,FALSE
+"full",6,"Dermatologicals",29,0.4828,0,"D","Dermatologicals",5,0.3333,8.356,TRUE,TRUE
+"full",6,"Dermatologicals",29,0.4828,0,"N","Nervous system",5,0.3333,2.101,FALSE,TRUE
+"full",6,"Dermatologicals",29,0.4828,0,"S","Sensory organs",2,0.1333,3.592,FALSE,FALSE
+"full",6,"Dermatologicals",29,0.4828,0,"A","Alimentary tract and metabolism",1,0.0667,0.698,FALSE,FALSE
+"full",6,"Dermatologicals",29,0.4828,0,"J","Antiinfectives for systemic use",1,0.0667,0.698,FALSE,FALSE
+"full",6,"Dermatologicals",29,0.4828,0,"V","Various",1,0.0667,1.997,FALSE,FALSE
+"full",7,"mixed",6,0.5,0,"G","Genito-urinary system and sex hormones",2,0.6667,15.624,FALSE,FALSE
+"full",7,"mixed",6,0.5,0,"H","Systemic hormonal preparations",1,0.3333,12.832,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"L","Antineoplastic and immunomodulating agents",133,0.5216,2.095,TRUE,TRUE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"J","Antiinfectives for systemic use",36,0.1412,1.394,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"A","Alimentary tract and metabolism",17,0.0667,0.764,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"B","Blood and blood forming organs",12,0.0471,0.705,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"H","Systemic hormonal preparations",11,0.0431,2,FALSE,TRUE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"G","Genito-urinary system and sex hormones",9,0.0353,0.862,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"N","Nervous system",7,0.0275,0.156,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"S","Sensory organs",6,0.0235,0.872,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"V","Various",6,0.0235,0.839,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"D","Dermatologicals",5,0.0196,0.957,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"C","Cardiovascular system",4,0.0157,0.157,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"M","Musculo-skeletal system",4,0.0157,0.442,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"R","Respiratory system",3,0.0118,0.322,FALSE,FALSE
+"major",1,"Antineoplastic and immunomodulating agents",437,0.4165,1,"P","Antiparasitic products",2,0.0078,0.905,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"N","Nervous system",104,0.6887,3.897,TRUE,TRUE
+"major",2,"Nervous system",270,0.4407,8,"C","Cardiovascular system",11,0.0728,0.726,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"R","Respiratory system",7,0.0464,1.266,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"A","Alimentary tract and metabolism",5,0.0331,0.379,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"M","Musculo-skeletal system",5,0.0331,0.931,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"V","Various",5,0.0331,1.181,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"J","Antiinfectives for systemic use",4,0.0265,0.262,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"S","Sensory organs",4,0.0265,0.984,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"G","Genito-urinary system and sex hormones",2,0.0132,0.322,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"L","Antineoplastic and immunomodulating agents",2,0.0132,0.053,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"B","Blood and blood forming organs",1,0.0066,0.099,FALSE,FALSE
+"major",2,"Nervous system",270,0.4407,8,"D","Dermatologicals",1,0.0066,0.322,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"L","Antineoplastic and immunomodulating agents",42,0.2979,1.197,TRUE,FALSE
+"major",3,"mixed",236,0.4025,3,"N","Nervous system",21,0.1489,0.843,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"A","Alimentary tract and metabolism",20,0.1418,1.625,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"C","Cardiovascular system",15,0.1064,1.062,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"J","Antiinfectives for systemic use",11,0.078,0.77,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"S","Sensory organs",7,0.0496,1.841,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"D","Dermatologicals",6,0.0426,2.081,FALSE,TRUE
+"major",3,"mixed",236,0.4025,3,"H","Systemic hormonal preparations",5,0.0355,1.647,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"G","Genito-urinary system and sex hormones",4,0.0284,0.694,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"P","Antiparasitic products",4,0.0284,3.294,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"V","Various",3,0.0213,0.76,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"R","Respiratory system",2,0.0142,0.388,FALSE,FALSE
+"major",3,"mixed",236,0.4025,3,"B","Blood and blood forming organs",1,0.0071,0.106,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"L","Antineoplastic and immunomodulating agents",36,0.24,0.964,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"J","Antiinfectives for systemic use",24,0.16,1.58,TRUE,FALSE
+"major",4,"mixed",213,0.2958,4,"C","Cardiovascular system",19,0.1267,1.264,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"G","Genito-urinary system and sex hormones",18,0.12,2.931,FALSE,TRUE
+"major",4,"mixed",213,0.2958,4,"N","Nervous system",15,0.1,0.566,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"A","Alimentary tract and metabolism",14,0.0933,1.069,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"B","Blood and blood forming organs",6,0.04,0.599,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"R","Respiratory system",6,0.04,1.092,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"H","Systemic hormonal preparations",4,0.0267,1.239,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"D","Dermatologicals",2,0.0133,0.65,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"S","Sensory organs",2,0.0133,0.494,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"V","Various",2,0.0133,0.475,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"M","Musculo-skeletal system",1,0.0067,0.188,FALSE,FALSE
+"major",4,"mixed",213,0.2958,4,"P","Antiparasitic products",1,0.0067,0.777,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"B","Blood and blood forming organs",31,0.2768,4.143,TRUE,TRUE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"M","Musculo-skeletal system",20,0.1786,5.022,FALSE,TRUE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"L","Antineoplastic and immunomodulating agents",18,0.1607,0.646,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"J","Antiinfectives for systemic use",13,0.1161,1.146,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"A","Alimentary tract and metabolism",12,0.1071,1.227,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"V","Various",5,0.0446,1.592,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"S","Sensory organs",4,0.0357,1.325,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"C","Cardiovascular system",3,0.0268,0.267,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"N","Nervous system",3,0.0268,0.152,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"G","Genito-urinary system and sex hormones",2,0.0179,0.437,FALSE,FALSE
+"major",5,"Blood and blood forming organs",202,0.4455,7,"P","Antiparasitic products",1,0.0089,1.032,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"C","Cardiovascular system",24,0.4898,4.887,TRUE,TRUE
+"major",6,"Cardiovascular system",100,0.51,7,"R","Respiratory system",7,0.1429,3.9,FALSE,TRUE
+"major",6,"Cardiovascular system",100,0.51,7,"A","Alimentary tract and metabolism",6,0.1224,1.402,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"N","Nervous system",4,0.0816,0.462,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"B","Blood and blood forming organs",2,0.0408,0.611,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"G","Genito-urinary system and sex hormones",2,0.0408,0.996,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"M","Musculo-skeletal system",2,0.0408,1.147,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"J","Antiinfectives for systemic use",1,0.0204,0.201,FALSE,FALSE
+"major",6,"Cardiovascular system",100,0.51,7,"V","Various",1,0.0204,0.728,FALSE,FALSE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"B","Blood and blood forming organs",9,0.375,5.613,TRUE,TRUE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"A","Alimentary tract and metabolism",7,0.2917,3.342,FALSE,TRUE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"J","Antiinfectives for systemic use",3,0.125,1.234,FALSE,FALSE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"V","Various",3,0.125,4.462,FALSE,FALSE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"M","Musculo-skeletal system",1,0.0417,1.173,FALSE,FALSE
+"major",7,"Blood and blood forming organs",58,0.5862,4,"S","Sensory organs",1,0.0417,1.548,FALSE,FALSE
+"major",8,"Nervous system",42,0.4524,2,"N","Nervous system",10,0.4348,2.46,TRUE,TRUE
+"major",8,"Nervous system",42,0.4524,2,"D","Dermatologicals",5,0.2174,10.618,FALSE,TRUE
+"major",8,"Nervous system",42,0.4524,2,"C","Cardiovascular system",3,0.1304,1.301,FALSE,FALSE
+"major",8,"Nervous system",42,0.4524,2,"J","Antiinfectives for systemic use",2,0.087,0.859,FALSE,FALSE
+"major",8,"Nervous system",42,0.4524,2,"G","Genito-urinary system and sex hormones",1,0.0435,1.062,FALSE,FALSE
+"major",8,"Nervous system",42,0.4524,2,"R","Respiratory system",1,0.0435,1.187,FALSE,FALSE
+"major",8,"Nervous system",42,0.4524,2,"V","Various",1,0.0435,1.553,FALSE,FALSE
+"major",9,"Cardiovascular system",38,0.3947,0,"C","Cardiovascular system",14,0.6087,6.074,TRUE,TRUE
+"major",9,"Cardiovascular system",38,0.3947,0,"R","Respiratory system",8,0.3478,9.493,FALSE,TRUE
+"major",9,"Cardiovascular system",38,0.3947,0,"S","Sensory organs",1,0.0435,1.615,FALSE,FALSE
